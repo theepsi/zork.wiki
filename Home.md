@@ -8,7 +8,7 @@ You are a normal person who suddenly wake up on a strange living room, you don't
 
 ## Map
 
-The map is a house with one bedroom, one bathroom and a storage room.
+The map is a house with one bedroom, one bathroom, a kitchen, a livingroom and a storage room.
 ![zork map](http://i.imgur.com/IOYNVkq.png)
 
 You will need to solve different puzzles to find the keys until you can open the main exit of the house.
