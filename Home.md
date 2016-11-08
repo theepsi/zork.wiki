@@ -17,7 +17,7 @@ You will need to solve different puzzles to find the keys until you can open the
 * **investigate** - you will look at the whole room items and exists available.
 * **open [north|east|west|south] door** - open a door without key.
 * **open [north|east|west|south] door with [item_name]** - open door with key.
-* **pockets **- shows your inventory.
+* **pockets** - shows your inventory.
 * **combine [items]** - will combine items to solve puzzles, create new items or create keys. (items must be on the inventory).
 * **drop [item_name]** - drops an item in the current room.
 * **pick up [item_name]** - pick up an item in the current room.
