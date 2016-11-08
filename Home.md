@@ -14,6 +14,7 @@ The map is a house with one bedroom, one bathroom, a kitchen, a livingroom and a
 You will need to solve different puzzles to find the keys until you can open the main exit of the house.
 
 ## Gameplay
+The game is case sensitive for now.
 * **north|east|west|south** - to visit the other house's areas.
 * **investigate** - you will look at the whole room items and exists available.
 * **open [north|east|west|south] door** - open a door without key.
