@@ -25,7 +25,6 @@ The game is case sensitive for now.
 * `pockets` - this command open player's inventory.
 * `take [item_name]` - player takes an item from the room.
 * `drop [item_name]` - player drops an item to the room. 
-
-* **open [north|east|west|south] door** - open a door without key.
-* **open [north|east|west|south] door with [item_name]** - open door with key.
-* **combine [items]** - will combine items to solve puzzles, create new items. (items must be on the inventory).
+* `combine [list_of_items]` - player can combine some items from its inventory by passing them throught the list. A successful combination will delete those items and create the new combinated one.
+* `open [north|east|west|south] door` - player can open unlocked doors with this command.
+* `open [north|east|west|south] door with [item_name]` - player can open locked doors with this command if it has the key in its inventory.
