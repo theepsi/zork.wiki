@@ -29,7 +29,8 @@ The game is case sensitive for now.
 * `use|read [item_name]` - will show the advanced description for that item if it has. 
 * `pockets` - this command open player's inventory.
 * `take [item_name]` - player takes an item from the room.
-* `drop [item_name]` - player drops an item to the room. 
+* `drop [item_name]` - player drops an item to the room.
+* `drop [item_name] [item_name_destination]` - player drops an item into another item. 
 * `combine [list_of_items]` - player can combine some items from its inventory by passing them throught the list. A successful combination will delete those items and create the new combinated one.
 * `open [north|east|west|south] door` - player can open unlocked doors with this command.
 * `open [north|east|west|south] door with [item_name]` - player can open locked doors with this command if it has the key in its inventory.
@@ -41,3 +42,4 @@ The game is case sensitive for now.
 * `lift the mattress` - will reveal a key if you are in an specific room.
 * `boil ice_cube` - will melt the ice revealing a key.
 * `move [a|b|c] [a|b|c]` - This command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
+* `ShowVats` - This command will show the current state of vats.
