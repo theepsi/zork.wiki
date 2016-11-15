@@ -15,11 +15,17 @@ You will need to solve different puzzles to find the keys until you can open the
 
 ## Gameplay
 The game is case sensitive for now.
-* **north|east|west|south** - to visit the other house's areas.
-* **investigate** - you will look at the whole room items and exists available.
+
+### Movement
+* `north|east|west|south` - to visit the other house's areas.
+
+### Interaction
+* `investigate|look` - player looks at the whole room and list every visible item.
+* `investigate|look [item_name]` - player investigates the item's content. The elements from the item's content will be accesible from the room after executing this command (they will become visible).
+* `pockets` - this command open player's inventory.
+* `take [item_name]` - player takes an item from the room.
+* `drop [item_name]` - player drops an item to the room. 
+
 * **open [north|east|west|south] door** - open a door without key.
 * **open [north|east|west|south] door with [item_name]** - open door with key.
-* **pockets** - shows your inventory.
-* **combine [items]** - will combine items to solve puzzles, create new items or create keys. (items must be on the inventory).
-* **drop [item_name]** - drops an item in the current room.
-* **pick up [item_name]** - pick up an item in the current room.
+* **combine [items]** - will combine items to solve puzzles, create new items. (items must be on the inventory).
