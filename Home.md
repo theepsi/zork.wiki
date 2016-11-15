@@ -41,5 +41,5 @@ The game is case sensitive for now.
 * `turn on cookers` - if player has a specific item it will turn on the cookers.
 * `lift the mattress` - will reveal a key if you are in an specific room.
 * `boil ice_cube` - will melt the ice revealing a key.
-* `move [a|b|c] [a|b|c]` - This command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
-* `show vats` - This command will show the current state of vats.
+* `move [a|b|c] [a|b|c]` - this command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
+* `show vats` - this command will show the current state of vats.
