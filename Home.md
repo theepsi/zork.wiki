@@ -16,6 +16,10 @@ You will need to solve different puzzles to find the keys until you can open the
 ## Gameplay
 The game is case sensitive for now.
 
+### Game
+* `quit` - exit the game.
+* `help|h` - print basic commands in game.
+
 ### Movement
 * `north|east|west|south` - to visit the other house's areas.
 
