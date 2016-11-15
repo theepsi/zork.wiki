@@ -42,4 +42,4 @@ The game is case sensitive for now.
 * `lift the mattress` - will reveal a key if you are in an specific room.
 * `boil ice_cube` - will melt the ice revealing a key.
 * `move [a|b|c] [a|b|c]` - This command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
-* `ShowVats` - This command will show the current state of vats.
+* `show vats` - This command will show the current state of vats.
