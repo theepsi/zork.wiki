@@ -27,7 +27,7 @@ The game is case sensitive for now.
 * `investigate|look` - player looks at the whole room and list every visible item.
 * `investigate|look [item_name]` - player investigates the item's content. The elements from the item's content will be accesible from the room after executing this command (they will become visible).
 * `use|read [item_name]` - will show the advanced description for that item if it has. 
-* `pockets` - this command open player's inventory.
+* `pockets` - this command open player's inventory.(Pockets are limitated to 3 items)
 * `take [item_name]` - player takes an item from the room.
 * `drop [item_name]` - player drops an item to the room.
 * `drop [item_name] [item_name_destination]` - player drops an item into another item. 
