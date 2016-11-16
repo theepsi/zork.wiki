@@ -36,10 +36,10 @@ The game is case sensitive for now.
 * `open [north|east|west|south] door with [item_name]` - player can open locked doors with this command if it has the key in its inventory.
 * `open [vault_name]` - player can open unlocked vaults.
 * `open [vault_name] [pin]` - player can open vaults with a PIN. The elements from vault's content will be accesible from the room after executing this command (they will become visible).
+* `move [a|b|c] [a|b|c]` - this command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
+* `show vats` - this command will show the current state of vats.
 
 ### Special [SPOILER ALERT]
 * `turn on cookers` - if player has a specific item it will turn on the cookers.
 * `lift the mattress` - will reveal a key if you are in an specific room.
 * `boil ice_cube` - will melt the ice revealing a key.
-* `move [a|b|c] [a|b|c]` - this command will be necessary to beat the last puzzle. It will move water from first param (source) to the second one (destination).
-* `show vats` - this command will show the current state of vats.
