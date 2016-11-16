@@ -4,7 +4,7 @@ Here you will find all you need to know to beat my Zork version.
 
 ## Theme
 
-You are a normal person who suddenly wake up on a strange living room, you don't know how and why you are there. You need to escape from there.
+The game starts, and you are in the middle of a strange room. How can you get out of here? You need to use your logic skills and investigate as much as you can to find the way to escape from that psycopath game.
 
 ## Map
 
